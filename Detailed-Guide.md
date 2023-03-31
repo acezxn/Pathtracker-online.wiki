@@ -29,6 +29,7 @@
 |Control point color         |The color of the control points of the path|
 |Open control point color.   |The color of the open control points (not counted in the full path)|
 |Robot color                 |The color used to draw the robot on the field|
+|Track velocity color        |The color of the bars used to visualize velocity of the robot's drivetrain|
 
 ### Robot settings
 
