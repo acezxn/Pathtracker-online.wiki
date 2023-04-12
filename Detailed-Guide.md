@@ -12,6 +12,12 @@
 
 ## Full settings reference
 
+### Path generation settings
+|Setting                     |Description|
+|---|---|
+|Curve type                  |The path generation algorithm used to create paths|
+|Point density               |The density of points inside paths|
+
 ### Field settings
 |Setting                     |Description|
 |---|---|
@@ -27,7 +33,7 @@
 |Path start color            |The color in the beginning of the generated path|
 |Path end color              |The color in the end of the generated path|
 |Control point color         |The color of the control points of the path|
-|Open control point color.   |The color of the open control points (not counted in the full path)|
+|Open control point color.   |The color of the direction handles (not counted in the full path)|
 |Robot color                 |The color used to draw the robot on the field|
 |Track velocity color        |The color of the bars used to visualize velocity of the robot's drivetrain|
 
