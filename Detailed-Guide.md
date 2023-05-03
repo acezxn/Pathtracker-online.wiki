@@ -1,16 +1,14 @@
-# Detailed guide
-
-## Export coordinates
+# Export coordinates
 
 - Configure the ```Things to output``` to either export the control point coordinates or the coordinates of the entire path.
 - In the ```format``` section, output coordinates' format can be easily modified by inputting text in the textboxs.
 
-## Sessions
+# Sessions
 
 - By hitting ```ctrl-s``` or other saving hotkey depending on your operating system, the application would output a JSON session file containing all the settings (except point density) and control point data.
 - The JSON session file can be loaded in a restarted application by adding the file to the ```Load session``` file input.
 
-## Full settings reference
+# Full settings reference
 
 ### Path generation settings
 |Setting                     |Description|
