@@ -33,6 +33,8 @@
 |Control point color         |The color of the control points of the path|
 |Open control point color.   |The color of the direction handles (not counted in the full path)|
 |Robot color                 |The color used to draw the robot on the field|
+|Lookahead circle color      |The color used to draw a circle around the robot with the radius equals to the lookahead radius|
+|Lookahead point color       |The color used to highlight the lookahead point|
 |Track velocity color        |The color of the bars used to visualize velocity of the robot's drivetrain|
 
 ### Robot settings
